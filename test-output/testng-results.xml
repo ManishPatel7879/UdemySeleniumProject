@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-05T11:40:26 IST" name="Loan Department" finished-at="2025-11-05T11:40:26 IST" duration-ms="202">
+    <groups>
+    </groups>
+    <test started-at="2025-11-05T11:40:26 IST" name="Personal Loan" finished-at="2025-11-05T11:40:26 IST" duration-ms="202">
+      <class name="test.Day1">
+        <test-method signature="Ram()[pri:0, instance:test.Day1@62379589]" started-at="2025-11-05T11:40:26 IST" name="Ram" finished-at="2025-11-05T11:40:26 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Ram -->
+        <test-method signature="test1()[pri:0, instance:test.Day1@62379589]" started-at="2025-11-05T11:40:26 IST" name="test1" finished-at="2025-11-05T11:40:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method signature="test2()[pri:0, instance:test.Day1@62379589]" started-at="2025-11-05T11:40:26 IST" name="test2" finished-at="2025-11-05T11:40:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="AfterTest()[pri:0, instance:test.Day1@62379589]" started-at="2025-11-05T11:40:26 IST" name="AfterTest" finished-at="2025-11-05T11:40:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterTest -->
+      </class> <!-- test.Day1 -->
+      <class name="test.Day2">
+        <test-method is-config="true" signature="BeforeTest()[pri:0, instance:test.Day2@1d296da]" started-at="2025-11-05T11:40:26 IST" name="BeforeTest" finished-at="2025-11-05T11:40:26 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeTest -->
+        <test-method signature="Test1()[pri:0, instance:test.Day2@1d296da]" started-at="2025-11-05T11:40:26 IST" name="Test1" finished-at="2025-11-05T11:40:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test1 -->
+        <test-method signature="test2()[pri:0, instance:test.Day2@1d296da]" started-at="2025-11-05T11:40:26 IST" name="test2" finished-at="2025-11-05T11:40:26 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+      </class> <!-- test.Day2 -->
+      <class name="test.Day3">
+        <test-method signature="LoginAPICarLoan()[pri:0, instance:test.Day3@7c7a06ec]" started-at="2025-11-05T11:40:26 IST" name="LoginAPICarLoan" finished-at="2025-11-05T11:40:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginAPICarLoan -->
+        <test-method signature="MobileLoginCarLoan()[pri:0, instance:test.Day3@7c7a06ec]" started-at="2025-11-05T11:40:26 IST" name="MobileLoginCarLoan" finished-at="2025-11-05T11:40:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileLoginCarLoan -->
+        <test-method signature="WebLoginCarLoan()[pri:0, instance:test.Day3@7c7a06ec]" started-at="2025-11-05T11:40:26 IST" name="WebLoginCarLoan" finished-at="2025-11-05T11:40:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WebLoginCarLoan -->
+      </class> <!-- test.Day3 -->
+      <class name="test.Day4">
+        <test-method signature="day4LoginAPIHOme()[pri:0, instance:test.Day4@75d4a5c2]" started-at="2025-11-05T11:40:26 IST" name="day4LoginAPIHOme" finished-at="2025-11-05T11:40:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- day4LoginAPIHOme -->
+        <test-method signature="day4MobileLoginHome()[pri:0, instance:test.Day4@75d4a5c2]" started-at="2025-11-05T11:40:26 IST" name="day4MobileLoginHome" finished-at="2025-11-05T11:40:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- day4MobileLoginHome -->
+        <test-method signature="day4WebLoginHome()[pri:0, instance:test.Day4@75d4a5c2]" started-at="2025-11-05T11:40:26 IST" name="day4WebLoginHome" finished-at="2025-11-05T11:40:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- day4WebLoginHome -->
+      </class> <!-- test.Day4 -->
+    </test> <!-- Personal Loan -->
+  </suite> <!-- Loan Department -->
+</testng-results>
